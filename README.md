@@ -43,7 +43,16 @@ A dual-mode (Dark & Light) anime starlight catgirl theme plugin for Google Antig
 
 > **兼容性说明**：自定义主题插件需要 **Google Antigravity 桌面端 App `v2.42.0+`**。目前 Antigravity 网页版暂不支持自定义主题插件。
 
-### 方式一：使用 Antigravity CLI 一键安装（推荐）
+### 方式一：直接让 Antigravity 自动安装（最省事，推荐）
+
+直接复制下面这段话粘贴进 Antigravity 对话框发送，它会自动完成下载、安装到对应目录，并返回启用链接：
+
+```text
+请帮我安装这个 Antigravity 主题插件：https://github.com/AliveNeko/agy-hajimi-starlight
+优先使用 `agy plugin install https://github.com/AliveNeko/agy-hajimi-starlight`；如果本机没有 `agy` 命令，请直接克隆（或下载解压）到 Antigravity 全局插件目录（Windows：`%USERPROFILE%\.gemini\config\plugins\agy-hajimi-starlight`，macOS/Linux：`~/.gemini/config/plugins/agy-hajimi-starlight`），确保 `plugin.json` 直接位于该目录根路径下。安装完成后请给出插件页面链接，方便我点击 Apply 启用主题。
+```
+
+### 方式二：使用 Antigravity CLI 一键安装
 
 ```bash
 agy plugin install https://github.com/AliveNeko/agy-hajimi-starlight
@@ -51,7 +60,7 @@ agy plugin install https://github.com/AliveNeko/agy-hajimi-starlight
 
 安装完成后，CLI 会自动同步到桌面端 App 的 **Plugins > Installed**。
 
-### 方式二：手动安装
+### 方式三：手动安装
 
 1. 克隆本仓库或下载 ZIP 并解压到 Antigravity 全局插件目录：
    - **Windows**：`%USERPROFILE%\.gemini\config\plugins\agy-hajimi-starlight`
@@ -116,8 +125,19 @@ agy-hajimi-starlight/
 - **Sibling theme**: Looking for a clean flat cel-shaded anime style? Check out **[agy-hajimi-starlight-cel](https://github.com/AliveNeko/agy-hajimi-starlight-cel)**.
 
 ### Installation
+
+**Option 1: Ask Antigravity to install it (easiest)**
+
+Paste this prompt into an Antigravity chat:
+
+```text
+Please install the Antigravity theme plugin from https://github.com/AliveNeko/agy-hajimi-starlight. Prefer `agy plugin install https://github.com/AliveNeko/agy-hajimi-starlight`; if `agy` is unavailable, clone (or download and extract) it into the global Antigravity plugins directory (`%USERPROFILE%\.gemini\config\plugins\agy-hajimi-starlight` on Windows, `~/.gemini/config/plugins/agy-hajimi-starlight` on macOS/Linux) with `plugin.json` directly at the root of that folder, then share the plugin link so I can click Apply.
+```
+
+**Option 2: CLI or manual install**
+
 ```bash
-# Via Antigravity CLI (recommended)
+# Via Antigravity CLI
 agy plugin install https://github.com/AliveNeko/agy-hajimi-starlight
 
 # Or clone manually into the global plugins folder
