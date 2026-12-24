@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/AliveNeko/agy-hajimi-starlight",
   "repository": "https://github.com/AliveNeko/agy-hajimi-starlight",
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "查看星梦喵语主题包的完整色板、语法高亮配置与可用预设",
     "帮我把星梦喵语聊天页壁纸的透明度调低一点，让代码阅读更清晰",

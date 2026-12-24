@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/logo.svg" width="96" height="96" alt="星梦喵语 · Starlight Neko Logo" />
+<img src="./assets/logo.png" width="96" height="96" alt="星梦喵语 · Starlight Neko Logo" />
 
 # 星梦喵语 · Starlight Neko
 
@@ -121,7 +121,7 @@ git clone https://github.com/AliveNeko/agy-hajimi-starlight.git ~/.gemini/config
 agy-hajimi-starlight/
 ├── plugin.json                            # 插件清单
 ├── assets/
-│   ├── logo.svg                           # 主题徽标
+│   ├── logo.png                           # 主题徽标
 │   ├── home-dark.webp                     # 星空厚涂 · 暗色首页壁纸
 │   ├── home-light.webp                    # 星空厚涂 · 亮色首页壁纸
 │   ├── chat-dark.webp                     # 星空厚涂 · 暗色聊天页壁纸
