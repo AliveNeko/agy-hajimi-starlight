@@ -1,0 +1,57 @@
+{
+  "id": "starlight-neko-cel-light",
+  "label": "星梦喵语 · 赛璐璐",
+  "mode": "light",
+  "seeds": {
+    "background": "#f6f3ff",
+    "foreground": "#221e42",
+    "primary": "#6b52d6",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#4f3ca8",
+    "sidebar": "#eee9fc",
+    "card": "#ffffff",
+    "homeGlow": "#9c84ff33",
+    "border": "#5b48a824",
+    "cardBorder": "#5b48a82e",
+    "link": "#3a5fd9",
+    "success": "#0f7b6c",
+    "warning": "#a85d00",
+    "error": "#c42764",
+    "sidebarStrong": "#e7e0fa",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#5b48a84a",
+    "cardBorderStrong": "#5b48a85c"
+  },
+  "syntax": {
+    "comment": "#6d6896",
+    "punctuation": "#565080",
+    "property": "#1e66a8",
+    "deleted": "#c42764",
+    "inserted": "#0f7b6c",
+    "tag": "#b82e74",
+    "constant": "#9c5600",
+    "number": "#b05100",
+    "string": "#147568",
+    "attrName": "#6b45c7",
+    "builtin": "#1c6b9e",
+    "operator": "#b82e74",
+    "variable": "#221e42",
+    "attrValue": "#147568",
+    "keyword": "#6c3fd1",
+    "function": "#3258c8",
+    "className": "#995700",
+    "regex": "#b82e74"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/cel-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/cel-chat-light.webp",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}
