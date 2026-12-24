@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agy-hajimi-starlight",
+  "displayName": "星梦喵语 · Starlight Neko",
+  "version": "1.0.0",
+  "description": "以蓝紫异色瞳星辰猫娘（哈基米）为灵感的 Google Antigravity 深浅双模式主题，包含星夜与星云配色、代码语法高亮及首页/聊天页猫娘壁纸。",
+  "author": {
+    "name": "AliveNeko",
+    "url": "https://github.com/AliveNeko"
+  },
+  "homepage": "https://github.com/AliveNeko/agy-hajimi-starlight",
+  "repository": "https://github.com/AliveNeko/agy-hajimi-starlight",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我应用星梦喵语主题并预览深浅双模式效果",
+    "切换到星梦喵语浅色或深色预设",
+    "调整星梦喵语主题的配色或壁纸透明度"
+  ]
+}
