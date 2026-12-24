@@ -3,7 +3,7 @@
   "name": "agy-hajimi-starlight",
   "displayName": "星梦喵语 · Starlight Neko",
   "version": "1.0.0",
-  "description": "以蓝紫异色瞳星辰猫娘（哈基米）为灵感的 Google Antigravity 双画风深浅双模式动态主题包，内置「星梦喵语（星空厚涂）」与「星梦喵语 · 赛璐璐（日漫平涂）」两套主题预设、代码语法高亮及动态壁纸。",
+  "description": "以蓝紫异色瞳星辰猫娘（哈基米）为灵感的 Google Antigravity 双画风深浅双模式主题包，内置「星梦喵语（星空厚涂）」与「星梦喵语 · 赛璐璐（日漫平涂）」两套主题预设、代码语法高亮及首页/聊天页猫娘壁纸。",
   "license": "AGPL-3.0",
   "keywords": [
     "theme",
@@ -13,7 +13,6 @@
     "hajimi",
     "dark",
     "light",
-    "animated-wallpaper",
     "starlight"
   ],
   "author": {
